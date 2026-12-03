@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>기업가정신과 윤리경영 · 기말 준비 사이트</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --ivory:#f5fbfc; --ivory2:#e6f7f9; --card:#ffffff;
+  --cyan:#0fb5bf; --cyan2:#12b5c9; --blue:#1b6fd1; --blue2:#2563eb;
+  --indigo:#1b6fd1; --indigo2:#2563eb; --indigo-deep:#0a2f5c; --indigo-soft:#e6f7f9;
+  --gold:#0e9aa8; --gold2:#12b5c9; --gold-bg:#e6f7f9; --gold-line:#8fd8e0;
+  --slate:#1e293b; --slate2:#5b6b7f; --line:#d7edf1; --line2:#a9dbe4;
+  --teal:#0e959e;
+  --shadow:0 10px 28px rgba(10,60,110,.13), 0 2px 6px rgba(10,60,110,.07);
+  --shadow-sm:0 4px 14px rgba(10,60,110,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:clip}
+body{margin:0;width:100%;overflow-x:clip;font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;background:var(--ivory);color:var(--slate);line-height:1.65;-webkit-font-smoothing:antialiased}
+button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+a{color:var(--indigo2)}
+.wrap{max-width:1060px;width:100%;margin:0 auto;padding:0 18px 64px}
+
+/* HERO */
+.hero{margin:0;padding:38px 18px 30px;background:linear-gradient(118deg,#082a52 0%,#1b6fd1 46%,#0fb5bf 100%);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-70px;top:-70px;width:280px;height:280px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.38),transparent 70%)}
+.hero-inner{max-width:1060px;margin:0 auto;position:relative;z-index:1}
+.hero .kicker{font-size:.82rem;letter-spacing:.14em;font-weight:700;color:var(--gold2);text-transform:uppercase}
+.hero h1{margin:8px 0 8px;font-size:clamp(1.55rem,4.5vw,2.3rem);line-height:1.25;font-weight:800;letter-spacing:-.02em}
+.hero p{margin:0;color:#d3eefb;font-size:.98rem;max-width:640px}
+.hero .hero-meta{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.hero .hero-meta span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);padding:5px 12px;border-radius:999px;font-size:.82rem;font-weight:600}
+
+/* SAVE NOTICE */
+.savebox{margin:22px 0 0;background:var(--gold-bg);border:1.5px solid var(--gold-line);border-radius:var(--radius);padding:18px 20px;box-shadow:var(--shadow-sm)}
+.savebox h2{margin:0 0 6px;font-size:1rem;color:#0a6b78;display:flex;align-items:center;gap:8px}
+.savebox p{margin:0;font-size:.92rem;color:#155e6b}
+.savebox strong{color:#0a6b78}
+
+/* SECTION HEAD */
+.sec-head{display:flex;align-items:flex-start;gap:14px;margin:42px 0 16px}
+.sec-num{flex:0 0 auto;width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,var(--cyan2),var(--blue2));color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.05rem;box-shadow:var(--shadow-sm)}
+.sec-head h2{margin:0;font-size:1.35rem;color:var(--indigo-deep);letter-spacing:-.01em;line-height:1.3}
+.sec-head p{margin:4px 0 0;color:var(--slate2);font-size:.93rem}
+
+/* OVERVIEW STAGES */
+.stages{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media(max-width:820px){.stages{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.stages{grid-template-columns:1fr}}
+.stage{border-radius:var(--radius);padding:18px;text-align:left;border:1.5px solid transparent;cursor:pointer;font-family:inherit;box-shadow:var(--shadow-sm);transition:transform .15s, box-shadow .15s;width:100%}
+.stage:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.stage .st-en{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;opacity:.75}
+.stage .st-ko{font-size:1.18rem;font-weight:800;margin:2px 0 2px}
+.stage .st-weeks{font-size:.85rem;font-weight:700;opacity:.85}
+.stage .st-desc{font-size:.88rem;margin:8px 0 0;line-height:1.55;opacity:.92}
+.stage.s1{background:linear-gradient(150deg,#eafcff,#bdeef3);color:var(--indigo-deep);border-color:#8fd8e0}
+.stage.s2{background:linear-gradient(150deg,#1ec8d8,#0fb5bf);color:#fff;border-color:#0aa3ae}
+.stage.s3{background:linear-gradient(150deg,#1b6fd1,#2563eb);color:#fff;border-color:#1b6fd1}
+.stage.s3 .st-desc{color:#d3e9fb}
+.stage.s4{background:linear-gradient(150deg,#ffffff,#e6f7f9);color:var(--indigo-deep);border-color:var(--line2)}
+.note{margin-top:14px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold2);border-radius:12px;padding:13px 16px;font-size:.9rem;color:var(--slate)}
+
+/* PROGRESS */
+.progress{margin-top:20px;background:var(--indigo-deep);color:#fff;border-radius:var(--radius);padding:20px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;box-shadow:var(--shadow)}
+@media(max-width:640px){.progress{grid-template-columns:1fr}}
+.progress .p-item{text-align:center}
+.progress .p-num{font-size:1.9rem;font-weight:800;color:var(--gold2);line-height:1.1}
+.progress .p-num small{font-size:1rem;color:#7fd4de;font-weight:700}
+.progress .p-label{font-size:.85rem;color:#cfeef5;margin-top:2px}
+.progress .bar{height:8px;background:rgba(255,255,255,.15);border-radius:99px;margin-top:10px;overflow:hidden}
+.progress .bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cyan2),#5ec8e8);border-radius:99px;transition:width .4s}
+
+/* WEEK NAV */
+.weeknav{position:sticky;top:0;z-index:20;background:rgba(245,251,252,.94);backdrop-filter:blur(8px);padding:12px 0 10px;margin:6px 0 0;width:100%}
+.weeknav .wn-label{font-size:.8rem;font-weight:800;color:var(--slate2);letter-spacing:.06em;margin:0 0 8px}
+.weeknav .wn-row{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;padding:0;width:100%}
+@media(max-width:900px){.weeknav .wn-row{grid-template-columns:repeat(5,minmax(0,1fr))}}
+@media(max-width:480px){.weeknav .wn-row{grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}}
+.wn-btn{border:1.5px solid var(--line2);background:#fff;color:var(--slate);border-radius:999px;padding:8px 4px;font-size:.88rem;font-weight:700;cursor:pointer;font-family:inherit;min-height:2.5rem;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;white-space:nowrap}
+@media(max-width:480px){.wn-btn{font-size:.8rem;padding:7px 2px}}
+.wn-btn:hover{border-color:var(--indigo2);color:var(--indigo)}
+.wn-btn.done{border-color:var(--gold2);background:var(--gold-bg);color:#0a6b78}
+.wn-btn .wn-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#cbd5e1;margin-left:6px;vertical-align:middle}
+.wn-btn.done .wn-dot{background:var(--gold2)}
+
+/* WEEK BLOCK */
+.week{margin-top:34px;scroll-margin-top:110px;width:100%;margin-left:auto;margin-right:auto}
+#weeks{width:100%}
+.week-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap;background:#fff;border:1px solid var(--line);border-radius:var(--radius) var(--radius) 0 0;padding:18px 20px 14px;border-bottom:none;width:100%}
+.week-head .wh-left{display:flex;gap:14px;align-items:flex-start;flex:1 1 520px;min-width:0}
+.week-head>div:last-child{flex:0 0 auto;margin-left:auto}
+@media(max-width:640px){.week-head{padding:16px}.week-head .wh-left{flex:1 1 100%}.week-head>div:last-child{margin-left:0}}
+.week-badge{flex:0 0 auto;background:var(--indigo);color:#fff;font-weight:800;border-radius:10px;padding:6px 12px;font-size:.95rem}
+.week[data-stage="교량"] .week-badge{background:var(--gold);color:#fff}
+.week[data-stage="각론"] .week-badge{background:var(--blue2)}
+.week-head h3{margin:0;font-size:1.18rem;color:var(--indigo-deep);line-height:1.35}
+.week-head .wh-stage{font-size:.8rem;font-weight:700;color:var(--gold);letter-spacing:.04em}
+.week-head .wh-sum{margin:5px 0 0;font-size:.92rem;color:var(--slate2);max-width:100%}
+.week-status{font-size:.85rem;font-weight:800;color:var(--indigo2);background:var(--indigo-soft);padding:6px 12px;border-radius:999px;white-space:nowrap}
+.week-status.full{background:var(--gold-bg);color:#0a6b78}
+.reset-btn{border:1.5px solid var(--line2);background:#fff;color:var(--slate2);border-radius:10px;padding:7px 14px;font-size:.85rem;font-weight:700;cursor:pointer;font-family:inherit}
+.reset-btn:hover{border-color:#b91c1c;color:#b91c1c}
+.cards{background:#fff;border:1px solid var(--line);border-radius:0 0 var(--radius) var(--radius);padding:16px;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;width:100%}
+@media(max-width:480px){.cards{grid-template-columns:1fr}}
+
+.kcard{border:1.5px solid var(--line);border-radius:14px;padding:16px;background:var(--ivory);display:flex;flex-direction:column;gap:8px;transition:border-color .15s, background .15s}
+.kcard.picked{border-color:transparent;background:linear-gradient(#f0fbfd,#f0fbfd) padding-box,linear-gradient(135deg,#0fb5bf,#2563eb) border-box;box-shadow:0 0 0 3px rgba(18,181,201,.18), var(--shadow-sm)}
+.kcard .kc-top{display:flex;align-items:flex-start;justify-content:space-between;gap:10px}
+.kcard h4{margin:0;font-size:1.02rem;color:var(--indigo-deep);line-height:1.4}
+.pick-btn{flex:0 0 auto;border:1.5px solid var(--indigo2);background:#fff;color:var(--indigo2);border-radius:999px;padding:6px 13px;font-size:.82rem;font-weight:800;cursor:pointer;font-family:inherit;min-height:2.25rem}
+.pick-btn:hover{background:var(--indigo-soft)}
+.kcard.picked .pick-btn{background:linear-gradient(135deg,var(--cyan),var(--blue2));color:#fff;border-color:transparent}
+.kcard .cmp{font-size:.9rem;color:var(--slate);background:#fff;border:1px dashed var(--line2);border-radius:10px;padding:10px 12px;margin:0}
+.kcard.picked .cmp{background:#fff}
+.kcard .cmp b{color:var(--indigo2);font-size:.78rem;display:block;letter-spacing:.05em;margin-bottom:2px}
+.kcard textarea{width:100%;min-height:96px;border:1.5px solid var(--gold-line);border-radius:10px;padding:10px 12px;font-family:inherit;font-size:.92rem;line-height:1.6;resize:vertical;background:#fff;color:var(--slate)}
+.kcard textarea:focus{outline:2px solid rgba(18,181,201,.5);border-color:var(--gold2)}
+.kcard .ta-label{font-size:.8rem;font-weight:800;color:#0a6b78}
+.kcard .ta-wrap{display:none;flex-direction:column;gap:6px}
+.kcard.picked .ta-wrap{display:flex}
+.limit-msg{display:none;font-size:.85rem;font-weight:700;color:#b91c1c;background:#fef2f2;border:1px solid #fecaca;border-radius:10px;padding:9px 12px;margin-top:10px}
+.limit-msg.show{display:block}
+
+/* OVERVIEW (MY KEYWORDS) */
+.myview{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow-sm)}
+.myview .empty{color:var(--slate2);font-size:.93rem;text-align:center;padding:22px 10px}
+.my-row{border-bottom:1px solid var(--line);padding:14px 2px}
+.my-row:last-child{border-bottom:none}
+.my-row .mr-week{font-weight:800;color:var(--indigo);font-size:.95rem;margin-bottom:6px}
+.my-row .mr-week span{color:var(--slate2);font-weight:600;font-size:.85rem;margin-left:6px}
+.my-chips{display:flex;flex-wrap:wrap;gap:8px}
+.my-chip{background:var(--indigo-soft);color:var(--indigo-deep);border:1px solid #a8ddef;border-radius:10px;padding:7px 12px;font-size:.88rem;font-weight:700}
+.my-chip.written{background:var(--gold-bg);border-color:var(--gold-line);color:#0a5561}
+.my-chip small{display:block;font-weight:500;font-size:.78rem;color:var(--slate2);margin-top:2px;max-width:300px;white-space:pre-wrap}
+footer{margin-top:44px;background:var(--ivory2);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;font-size:.88rem;color:var(--slate2)}
+footer b{color:var(--slate)}
+.top-btn{position:fixed;right:16px;bottom:16px;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--cyan),var(--blue2));color:#fff;border:none;font-size:1.2rem;cursor:pointer;box-shadow:var(--shadow);z-index:30}
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}.stage{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="kicker">Entrepreneurship &amp; Business Ethics</div>
+    <h1>기업가정신과 윤리경영 · 기말 준비 사이트</h1>
+    <p>한 학기의 흐름을 네 단계로 되짚고, 주차마다 키워드 3개를 골라 내 말로 설명을 써 보며 정리하는 총정리 페이지입니다.</p>
+    <div class="hero-meta"><span>수업한 10개 주차</span><span>키워드 후보 50개</span><span>주차마다 3개 선택</span></div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="savebox" role="note">
+    <h2>💾 자동 저장 안내 — 꼭 읽어 주세요</h2>
+    <p>고른 키워드와 직접 쓴 설명은 <strong>이 기기·이 브라우저에 자동 저장</strong>돼서, 다음에 다시 열어도 그대로 남아 있습니다. 다른 기기나 다른 브라우저에서는 보이지 않고, 브라우저 데이터(방문 기록·쿠키 등)를 지우면 함께 사라지니 중요한 설명은 따로 백업해 두세요.</p>
+  </div>
+
+  <!-- 1 OVERVIEW -->
+  <div class="sec-head"><div class="sec-num">1</div><div>
+    <h2>전체 개요 — 네 단계로 보는 한 학기</h2>
+    <p>기업가정신에서 출발해 테라노스를 건너 윤리 이론으로, 다시 각론으로 이어지는 흐름입니다. 단계 블록을 누르면 해당 주차로 이동합니다.</p>
+  </div></div>
+
+  <div class="stages">
+    <button class="stage s1" data-goto="w2"><div class="st-en">Entrepreneurship</div><div class="st-ko">기업가정신</div><div class="st-weeks">2~4주차</div><p class="st-desc">신결합·기회·실행으로 가치를 만드는 과정</p></button>
+    <button class="stage s2" data-goto="w5"><div class="st-en">Bridge</div><div class="st-ko">교량</div><div class="st-weeks">5주차</div><p class="st-desc">혁신의 서사가 기만이 되는 경계를 판정하는 자리</p></button>
+    <button class="stage s3" data-goto="w6"><div class="st-en">Ethics Theory</div><div class="st-ko">윤리 이론</div><div class="st-weeks">6~8주차</div><p class="st-desc">판단의 절차(6)·기준(7)와 사회적 책임 프레임워크(8)</p></button>
+    <button class="stage s4" data-goto="w10"><div class="st-en">Applications</div><div class="st-ko">각론</div><div class="st-weeks">10~12주차</div><p class="st-desc">이익과 책임의 연결(10)·기업문화와 윤리리더십(11)·환경에 대한 책임(12)</p></button>
+  </div>
+  <div class="note"><strong>안내:</strong> 9주차는 중간고사 주차라 카드가 없습니다. 사회적 책임은 8주차에서 시작해 중간고사 뒤 10주차로 이어집니다. 1주차 OT와 13주차 팀 발표도 카드에 없습니다.</div>
+
+  <div class="progress" aria-live="polite">
+    <div class="p-item"><div class="p-num"><span id="pPicked">0</span><small> / 30</small></div><div class="p-label">내 키워드</div><div class="bar"><i id="barPicked" style="width:0%"></i></div></div>
+    <div class="p-item"><div class="p-num"><span id="pWritten">0</span><small>개</small></div><div class="p-label">설명까지 쓴 키워드</div><div class="bar"><i id="barWritten" style="width:0%"></i></div></div>
+    <div class="p-item"><div class="p-num"><span id="pWeeks">0</span><small> / 10</small></div><div class="p-label">키워드 3개를 다 고른 주차</div><div class="bar"><i id="barWeeks" style="width:0%"></i></div></div>
+  </div>
+
+  <!-- 2 WEEKLY -->
+  <div class="sec-head"><div class="sec-num">2</div><div>
+    <h2>주차별 학습 — 키워드 3개 고르고, 내 말로 써 보기</h2>
+    <p>주차마다 개념 후보 5개가 카드로 놓여 있습니다. 가장 중요하다고 생각하는 3개를 골라 <strong>내 키워드</strong>로 표시하고, 고른 키워드마다 설명을 직접 써 보세요. 정답은 주어지지 않습니다 — 스스로 써 본 설명이 시험장에서 꺼내 쓸 수 있는 설명이 됩니다.</p>
+  </div></div>
+
+  <nav class="weeknav" aria-label="주차 바로가기"><p class="wn-label">주차 바로가기</p><div class="wn-row" id="wnRow"></div></nav>
+  <div id="weeks"></div>
+
+  <!-- 3 MY KEYWORDS -->
+  <div class="sec-head"><div class="sec-num">3</div><div>
+    <h2>내 키워드 한눈에 보기</h2>
+    <p>주차별로 고른 내 키워드입니다. 시험 직전에는 여기서 내가 고른 것만 빠르게 훑어 보세요.</p>
+  </div></div>
+  <div class="myview" id="myView"></div>
+
+  <footer>
+    <p style="margin:0 0 8px"><b>기업가정신과 윤리경영 · 기말 준비 사이트</b> — 수업에서 다룬 강의 정리 내용을 근거로 만들었습니다.</p>
+    <p style="margin:0">키워드 카드의 비교는 헷갈리는 개념과 견줘 볼 질문만 제시합니다. 개념의 설명은 직접 써 보면서 완성하고, 정확한 내용은 강의 자료로 한 번 더 확인하세요.</p>
+  </footer>
+
+</div>
+<button class="top-btn" id="topBtn" aria-label="맨 위로">↑</button>
+
+<script>
+var WEEKS = [
+{w:2, title:"기업가정신의 개념", stage:"기업가정신", sum:"기업가는 아이디어를 제안하는 사람이 아니라, 이미 있는 요소들을 새롭게 결합해 새로운 가치를 만드는 '신결합의 수행자'라는 명제를 세운 주차입니다. 슘페터의 신결합 5유형과 창조적 파괴, 창업자·발명가·자본가·경영자와 기업가의 역할 구분, 불확실성을 부담하는 기업가의 기능을 배웠습니다.", cards:[
+ ["슘페터의 신결합","'발명'과 '신결합'은 무엇이 다를까요? 새로 만든 것과 이미 있는 것을 새롭게 묶은 것의 차이를 써 보세요."],
+ ["신결합 5유형","다섯 유형 중 서로 헷갈리는 두 유형을 골라, 무엇이 어떻게 다른지 써 보세요."],
+ ["창조적 파괴","'단순한 경쟁 심화'와 무엇이 다를까요? 기존 질서가 무너지고 새 질서가 생기는 과정을 써 보세요."],
+ ["기업가와 경영자의 구분","창업자·발명가·자본가·경영자 중 기업가와 가장 헷갈리는 역할 하나를 골라 차이를 써 보세요."],
+ ["불확실성 부담","'위험'과 '불확실성'은 무엇이 다를까요? 계산할 수 있는 것과 없는 것의 차이를 써 보세요."]]},
+{w:3, title:"기회 포착·혁신과 창업과정", stage:"기업가정신", sum:"기회는 하늘에서 떨어지는 것이 아니라 발견·형성·검증되는 과정이라는 것을 배운 주차입니다. 아이디어와 사업기회의 차이, 커즈너의 발견 관점과 슘페터의 창출 관점, 환경변화 4축, 위험과 불확실성의 구분, 그리고 확신이 아니라 문제·해결·거래 증거로 확인하는 법을 다뤘습니다.", cards:[
+ ["사업기회","'아이디어'와 '사업기회'는 무엇이 다를까요? 좋은 생각이 사업이 되려면 무엇이 더 필요한지 써 보세요."],
+ ["기회의 발견과 형성","커즈너의 발견 관점과 슘페터의 창출 관점은 무엇이 다를까요? 기회가 이미 있는지, 만들어지는지 써 보세요."],
+ ["환경변화 4축","네 축 중 하나가 바뀌면 기회가 어떻게 생길까요? 축 하나를 골라 연결해 써 보세요."],
+ ["위험과 불확실성","두 개념은 무엇이 다를까요? 확률로 계산되는 것과 그렇지 않은 것의 차이를 써 보세요."],
+ ["증거 (문제·해결·거래)","'확신'과 '증거'는 무엇이 다를까요? 세 가지 증거 중 가장 약한 것을 어떻게 확인할지 써 보세요."]]},
+{w:4, title:"기업가적 실행과 성장의 동학", stage:"기업가정신", sum:"신결합이 실제로 실행되는 과정을 가설·증거·자본·서사로 본 주차입니다. 비즈니스모델 3대 가설, 관심에서 지불·반복으로 올라가는 증거 위계, 사실·목표·가정·약속을 나누는 서사 감사, 벤처캐피털의 역할, 창업자 권력과 성장 압력이 만드는 위험을 배웠습니다.", cards:[
+ ["비즈니스모델 3대 가설","세 가설(가치 창출·전달·획득) 중 하나가 틀리면 무엇이 달라질까요? 하나를 골라 써 보세요."],
+ ["증거 위계","'관심'과 '지불'은 증거로서 무엇이 다를까요? 단계가 올라갈수록 무엇이 강해지는지 써 보세요."],
+ ["서사 감사 (사실·목표·가정·약속)","'비전'과 '약속'은 무엇이 다를까요? 네 칸 중 하나가 비면 왜 위험한지 써 보세요."],
+ ["벤처캐피털","슘페터의 은행가와 벤처캐피털은 무엇이 다를까요? 돈을 대는 방식의 차이를 써 보세요."],
+ ["창업자 권력과 성장 압력","'창업자 리더십'과 견제 없는 권력은 무엇이 다를까요? 권력이 집중될 때 무엇이 무너지는지 써 보세요."]]},
+{w:5, title:"혁신은 언제 기만으로 변하는가", stage:"교량", sum:"테라노스를 통해 혁신의 서사가 기만으로 변하는 경계를 판정한 교량 주차입니다. 주장·실행·실증·표상 4열로 격차를 확인하고, 가설에서 비전·과장·기만으로 넘어가는 경계, 은폐와 허위표현의 차이, 서사와 자본·권력이 서로를 키우는 자기강화 구조를 다뤘습니다.", cards:[
+ ["주장·실행·실증·표상 4열","네 칸 중 하나가 비면 판정이 어떻게 달라질까요? 칸 하나를 골라 써 보세요."],
+ ["과장과 기만의 경계","'기술 실패'와 '기만'은 무엇이 다를까요? 어디서부터 기만인지 기준을 써 보세요."],
+ ["스탠스 라인업 (A~D)","A(정당한 시도)와 D(처음부터 기만)의 판단 근거는 무엇이 다를까요? 써 보세요."],
+ ["은폐와 허위표현","'말하지 않은 것'과 '거짓으로 말한 것'은 무엇이 다를까요? 책임이 어떻게 달라지는지 써 보세요."],
+ ["자기강화 구조","네 요소(서사·투자유치·성장 압력·권력 집중) 중 하나가 끊기면 무엇이 달라질까요? 써 보세요."]]},
+{w:6, title:"기업윤리의 필요성과 윤리적 의사결정", stage:"윤리 이론", sum:"법 준수는 필요조건일 뿐이며, 윤리적 판단은 절차를 거쳐 정당화된다는 것을 배운 주차입니다. 합법성과 윤리성의 구분, 7단계 의사결정 모형, 가치와 관행의 차이, 역지사지·신문테스트 같은 판단 도구를 익혔고, '가치를 만들었는가'에서 '정당하게 만들었는가'로 질문이 확장됐습니다.", cards:[
+ ["합법성과 윤리성","'법 준수'와 윤리적 정당성은 무엇이 다를까요? 합법이지만 윤리적으로 문제인 경우를 써 보세요."],
+ ["7단계 의사결정 모형","'직감으로 판단하기'와 무엇이 다를까요? 단계를 거치면 무엇이 달라지는지 써 보세요."],
+ ["가치와 관행","'관행'과 윤리는 무엇이 다를까요? 오래 해 온 일이 왜 정당하지 않을 수 있는지 써 보세요."],
+ ["역지사지·신문테스트","두 테스트는 각각 무엇을 확인하나요? 차이를 써 보세요."],
+ ["'가치를 만들었는가'에서 '정당하게 만들었는가'로","두 질문은 무엇이 다를까요? 기업가정신과 기업윤리가 만나는 지점을 써 보세요."]]},
+{w:7, title:"기업윤리의 이론적 배경", stage:"윤리 이론", sum:"윤리적 판단의 근거를 세 가지 렌즈로 본 주차입니다. 결과로 판단하는 공리주의와 그 한계, 원칙과 인간 존엄으로 판단하는 의무론, 행위자의 품성으로 판단하는 미덕윤리를 비교했고, 윤리적 상대주의의 한계와 근거를 공개하고 반론에 답하는 판단 방식을 배웠습니다.", cards:[
+ ["윤리적 상대주의","'의견이 다르면 모두 타당하다'는 주장과 무엇이 다를까요? 상대주의의 한계를 써 보세요."],
+ ["공리주의","'다수결'과 무엇이 다를까요? 전체 행복을 재는 방식의 차이를 써 보세요."],
+ ["공리주의의 한계","'좋은 결과'와 허용 가능성은 무엇이 다를까요? 소수자 희생이 왜 문제인지 써 보세요."],
+ ["의무론","'결과가 좋다'는 기준과 무엇이 다를까요? 보편화 가능성과 인간을 목적으로 대우한다는 말을 써 보세요."],
+ ["미덕윤리","'무엇을 할 것인가'와 '어떤 사람이 될 것인가'는 무엇이 다를까요? 행위자와 행위의 차이를 써 보세요."]]},
+{w:8, title:"기업의 사회적 책임과 이해관계자", stage:"윤리 이론", sum:"기업은 누구에게 어떤 책임을 지는가를 세 관점으로 본 주차입니다. 피해를 막는 최소한의 도덕이론, 자발적 기여의 자선모형, 관계를 지도로 그려 조정하는 이해관계자모형과 동반성장 생태계를 다뤘습니다.", cards:[
+ ["최소한의 도덕이론","'자선모형'과 무엇이 다를까요? 피해를 막는 것과 기여하는 것의 차이를 써 보세요."],
+ ["자선모형","'사업의 책임'과 기부는 무엇이 다를까요? 자발적 기여의 한계를 써 보세요."],
+ ["이해관계자모형","'이해관계자 명단'과 지도는 무엇이 다를까요? 관계를 그리는 이유를 써 보세요."],
+ ["이해관계자 지도와 구조적 조정","'한쪽만 보호하기'와 구조적 조정은 무엇이 다를까요? 써 보세요."],
+ ["동반성장 생태계","'단순 거래'와 구조적 상호의존은 무엇이 다를까요? 써 보세요."]]},
+{w:10, title:"기업의 이익과 사회적 책임의 연결", stage:"각론", sum:"이익 추구는 어디까지 정당하고, 책임은 사업과 어떻게 연결되는지 본 주차입니다. 주주 이익 중심의 경제모형과 그 한계, 거래 밖 피해인 외부효과, 이익과 피해의 합계만으로 판단할 때의 한계와 권리 검토, 책임을 사업에 연결하는 전략모형과 지속가능성을 배웠습니다.", cards:[
+ ["경제모형","'전략모형'과 무엇이 다를까요? 주주 이익 중심 관점의 한계를 써 보세요."],
+ ["외부효과","'거래 당사자의 손해'와 무엇이 다를까요? 거래 밖에 생기는 피해를 써 보세요."],
+ ["결과 비교의 한계와 권리 검토","이익과 피해의 합계만으로 판단하는 것과 무엇이 다를까요? 권리를 함께 봐야 하는 이유를 써 보세요."],
+ ["전략모형","'자선모형'과 무엇이 다를까요? 책임을 사업에 연결한다는 말을 써 보세요."],
+ ["지속가능성","'수익 효과'와 별개로 지켜야 할 책임은 무엇일까요? 경제·사회·환경을 함께 써 보세요."]]},
+{w:11, title:"기업문화와 윤리리더십", stage:"각론", sum:"개인의 선의를 조직의 문화와 리더십으로 작동시키는 법을 본 주차입니다. 공식 규정과 실제 관행의 차이, 강한 문화와 윤리적 문화의 구분, 반복되는 행동이 만드는 윤리적 습관, 개인 책임과 조직 설계 책임, 효과리더십과 윤리리더십의 차이를 다뤘습니다.", cards:[
+ ["기업문화 (공식 규정과 실제 관행)","'규정집'과 실제 문화는 무엇이 다를까요? 써 보세요."],
+ ["강한 문화와 윤리적 문화","두 개념은 무엇이 다를까요? 강하기만 한 문화가 왜 위험한지 써 보세요."],
+ ["반복되는 행동과 윤리적 습관","'한 번의 선택'과 습관은 무엇이 다를까요? 써 보세요."],
+ ["개인 책임과 조직 설계 책임","'개인이 나빴다'는 설명과 무엇이 다를까요? 조직 설계가 왜 책임이 되는지 써 보세요."],
+ ["효과리더십과 윤리리더십","두 리더십은 목표와 수단에서 무엇이 다를까요? 써 보세요."]]},
+{w:12, title:"기업의 환경에 대한 책임", stage:"각론", sum:"환경비용이 가격에 담기지 않을 때 시장과 정부와 기업은 각각 무엇을 해야 하는지 본 주차입니다. 조달부터 폐기까지 가치사슬 전 과정의 영향, 외부성과 사회적 비용, 공공재와 무임승차, 시장 중심 해결의 가능성과 한계, 정부규제와 윤리적 책임의 관계를 배웠습니다.", cards:[
+ ["가치사슬 전 과정의 환경영향","'생산 단계만 보기'와 무엇이 다를까요? 조달부터 폐기까지 써 보세요."],
+ ["외부성과 환경비용의 전가","'기업 장부의 비용'과 사회적 비용은 무엇이 다를까요? 써 보세요."],
+ ["공공재와 무임승차","'외부성' 문제와 공공재 문제는 무엇이 다를까요? 써 보세요."],
+ ["시장 중심 해결과 그 한계","'사후 보상'과 사전 예방은 무엇이 다를까요? 비가역적 손실을 써 보세요."],
+ ["정부규제와 윤리적 책임","'법적 기준 충족'과 윤리적 선택은 무엇이 다를까요? 써 보세요."]]}
+];
+
+var LS_KEY = "ethics-final-keywords-v2";
+var state = {};
+try { state = JSON.parse(localStorage.getItem(LS_KEY) || "{}") || {}; } catch(e){ state = {}; }
+function save(){ try{ localStorage.setItem(LS_KEY, JSON.stringify(state)); }catch(e){} }
+function key(w,i){ return "w"+w+"_"+i; }
+
+var weeksEl = document.getElementById("weeks");
+var wnRow = document.getElementById("wnRow");
+
+WEEKS.forEach(function(wk){
+  var nav = document.createElement("button");
+  nav.className = "wn-btn"; nav.id = "nav-w"+wk.w; nav.type="button";
+  nav.innerHTML = wk.w+"주차<span class='wn-dot'></span>";
+  nav.addEventListener("click", function(){ document.getElementById("w"+wk.w).scrollIntoView({behavior:"smooth"}); });
+  wnRow.appendChild(nav);
+
+  var sec = document.createElement("section");
+  sec.className = "week"; sec.id = "w"+wk.w; sec.setAttribute("data-stage", wk.stage);
+  var head = document.createElement("div"); head.className="week-head";
+  head.innerHTML = "<div class='wh-left'><div class='week-badge'>"+wk.w+"주차</div><div><div class='wh-stage'>"+wk.stage+"</div><h3>"+wk.title+"</h3><p class='wh-sum'>"+wk.sum+"</p></div></div>"
+    + "<div style='display:flex;gap:8px;align-items:center;flex-wrap:wrap'><span class='week-status' id='status-w"+wk.w+"'>0 / 3 선택</span><button class='reset-btn' type='button' data-reset='"+wk.w+"'>이 주차 초기화</button></div>";
+  sec.appendChild(head);
+  var msg = document.createElement("div"); msg.className="limit-msg"; msg.id="limit-w"+wk.w;
+  msg.textContent = "주차마다 최대 3개까지만 고를 수 있습니다. 다른 키워드를 고르려면 먼저 선택한 것 중 하나를 해제해 주세요.";
+  var cardsWrap = document.createElement("div"); cardsWrap.className="cards";
+  wk.cards.forEach(function(c, i){
+    var k = key(wk.w, i);
+    var picked = !!(state[k] && state[k].p);
+    var card = document.createElement("article");
+    card.className = "kcard" + (picked ? " picked" : "");
+    card.id = "card-"+k;
+    card.innerHTML = "<div class='kc-top'><h4>"+c[0]+"</h4><button class='pick-btn' type='button' data-pick='"+k+"' data-week='"+wk.w+"'>"+(picked?"✓ 내 키워드":"＋ 내 키워드로")+"</button></div>"
+      + "<p class='cmp'><b>비교해서 써 보기</b>"+c[1]+"</p>"
+      + "<div class='ta-wrap'><label class='ta-label' for='ta-"+k+"'>내 말로 설명 쓰기</label><textarea id='ta-"+k+"' data-ta='"+k+"' placeholder='정의가 아니라, 비교 질문에 답하듯 내 말로 써 보세요.'>"+(state[k]&&state[k].t?escapeHtml(state[k].t):"")+"</textarea></div>";
+    cardsWrap.appendChild(card);
+  });
+  sec.appendChild(cardsWrap);
+  cardsWrap.appendChild(msg);
+  // move msg inside styling: place after cards grid visually by appending to sec instead
+  sec.appendChild(msg);
+  weeksEl.appendChild(sec);
+});
+function escapeHtml(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+document.addEventListener("click", function(e){
+  var pb = e.target.closest("[data-pick]");
+  if(pb){
+    var k = pb.getAttribute("data-pick");
+    var w = parseInt(pb.getAttribute("data-week"),10);
+    var cur = state[k] || {};
+    if(cur.p){
+      cur.p = false; state[k]=cur; save();
+      document.getElementById("limit-w"+w).classList.remove("show");
+    } else {
+      var count = 0;
+      WEEKS.forEach(function(wk){ if(wk.w===w){ wk.cards.forEach(function(_,i){ var kk=key(w,i); if(state[kk]&&state[kk].p) count++; }); }});
+      if(count>=3){ document.getElementById("limit-w"+w).classList.add("show"); return; }
+      cur.p = true; state[k]=cur; save();
+    }
+    refresh();
+    return;
+  }
+  var rb = e.target.closest("[data-reset]");
+  if(rb){
+    var w2 = parseInt(rb.getAttribute("data-reset"),10);
+    WEEKS.forEach(function(wk){ if(wk.w===w2){ wk.cards.forEach(function(_,i){ delete state[key(w2,i)]; var ta=document.getElementById("ta-"+key(w2,i)); if(ta) ta.value=""; }); }});
+    save();
+    var lm = document.getElementById("limit-w"+w2); if(lm) lm.classList.remove("show");
+    refresh();
+    return;
+  }
+  var st = e.target.closest("[data-goto]");
+  if(st){ var t=document.getElementById(st.getAttribute("data-goto")); if(t) t.scrollIntoView({behavior:"smooth"}); }
+});
+document.addEventListener("input", function(e){
+  var ta = e.target.closest("[data-ta]");
+  if(!ta) return;
+  var k = ta.getAttribute("data-ta");
+  var cur = state[k] || {}; cur.t = ta.value; state[k]=cur; save(); refreshProgressOnly();
+});
+
+function refresh(){
+  WEEKS.forEach(function(wk){
+    wk.cards.forEach(function(_,i){
+      var k=key(wk.w,i); var picked = !!(state[k]&&state[k].p);
+      var card=document.getElementById("card-"+k);
+      if(card){ card.classList.toggle("picked", picked);
+        var btn=card.querySelector("[data-pick]"); if(btn) btn.textContent = picked ? "✓ 내 키워드" : "＋ 내 키워드로"; }
+    });
+  });
+  refreshProgressOnly(); renderMyView();
+}
+function counts(){
+  var picked=0, written=0, fullWeeks=0;
+  WEEKS.forEach(function(wk){
+    var c=0;
+    wk.cards.forEach(function(_,i){ var s=state[key(wk.w,i)]; if(s&&s.p){ picked++; c++; if(s.t && s.t.trim().length>0) written++; } });
+    if(c===3) fullWeeks++;
+    var st=document.getElementById("status-w"+wk.w);
+    if(st){ st.textContent = c+" / 3 선택"; st.classList.toggle("full", c===3); }
+    var nav=document.getElementById("nav-w"+wk.w); if(nav) nav.classList.toggle("done", c===3);
+  });
+  return {picked:picked, written:written, fullWeeks:fullWeeks};
+}
+function refreshProgressOnly(){
+  var c=counts();
+  document.getElementById("pPicked").textContent=c.picked;
+  document.getElementById("pWritten").textContent=c.written;
+  document.getElementById("pWeeks").textContent=c.fullWeeks;
+  document.getElementById("barPicked").style.width=(c.picked/30*100)+"%";
+  document.getElementById("barWritten").style.width=(c.picked? (c.written/30*100):0)+"%";
+  document.getElementById("barWeeks").style.width=(c.fullWeeks/10*100)+"%";
+  renderMyView();
+}
+function renderMyView(){
+  var mv=document.getElementById("myView");
+  var any=false; var html="";
+  WEEKS.forEach(function(wk){
+    var chips="";
+    wk.cards.forEach(function(c,i){ var s=state[key(wk.w,i)]; if(s&&s.p){ any=true; var has = s.t && s.t.trim().length>0;
+      chips += "<span class='my-chip"+(has?" written":"")+"'>"+c[0]+(has?"<small>"+escapeHtml(s.t)+"</small>":"<small>아직 설명을 쓰지 않았습니다</small>")+"</span>"; } });
+    if(chips) html += "<div class='my-row'><div class='mr-week'>"+wk.w+"주차<span>"+wk.title+"</span></div><div class='my-chips'>"+chips+"</div></div>";
+  });
+  mv.innerHTML = any ? html : "<div class='empty'>아직 고른 키워드가 없습니다. 위 주차별 학습에서 주차마다 3개씩 골라 보세요.</div>";
+}
+document.getElementById("topBtn").addEventListener("click", function(){ window.scrollTo({top:0, behavior:"smooth"}); });
+refresh();
+</script>
+</body>
+</html>
